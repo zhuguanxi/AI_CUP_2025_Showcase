@@ -1,0 +1,31 @@
+# Competition raw / processed datasets and derived private data
+/data/
+*.csv
+*.parquet
+*.npy
+*.npz
+
+# Trained models and artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+*.safetensors
+/checkpoints/
+/outputs/
+/results/
+/catboost_info/
+
+# Credentials and environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+**/__pycache__/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
