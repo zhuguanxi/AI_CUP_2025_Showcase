@@ -4,7 +4,7 @@
 
 This is a **curated, lightweight code showcase** based on my team's AI CUP 2025 Spring project, *Precise Analysis of Table Tennis Smart Racket Data*. The competition project received an **Honorable Mention (佳作)**.
 
-> **Scope:** Selected, adapted excerpts only. This is **not** the original full training repository, and it does **not** contain competition datasets, trained checkpoints, or official submission files. The original private repository remains unchanged.
+> **Scope:** Selected, adapted excerpts only. This is **not** the original full training repository, and it does **not** contain competition datasets, trained checkpoints, or official submission files.
 
 ## Problem
 
@@ -43,7 +43,7 @@ The competition-time validation split was drawn at the sample level (at one stag
 
 ## My contribution
 
-Participated in the full modeling workflow: dataset exploration and preprocessing, feature engineering, model experimentation, validation, and submission preparation. This repository focuses on the code and engineering decisions relevant to an AI/ML engineering interview.
+I developed the code for this project across the full modeling workflow: dataset exploration and preprocessing, feature engineering, model experimentation, validation, submission preparation, and the later cleanup. This repository focuses on the code and engineering decisions relevant to an AI/ML engineering role.
 
 ## Reproducible smoke tests (synthetic data only)
 
@@ -76,11 +76,10 @@ tests/
 
 ## Important limits
 
-- This portfolio **does not claim any particular official leaderboard score**. The award information should be supported with an official certificate or public organizer announcement if requested.
+- This portfolio **does not claim any particular official leaderboard score**.
 - Only a **representative** set of algorithms and implementation ideas is included. Model training configs are not guaranteed to reproduce the exact original competition results.
-- The original data source's redistribution terms have not been verified. **No competition data or model artifacts are included.**
-- Code was adapted from a **team repository**; confirm that the team members agree to a public code excerpt before publishing.
-- There is no explicit license in this showcase. Do not add an open-source license without determining ownership and receiving the needed permissions.
+- **No competition data or model artifacts are included.**
+- No open-source license is granted for this code.
 
 ## Tech stack
 
